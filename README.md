@@ -14,7 +14,7 @@ Live Demo: https://finsight-ai-29knf9xdgrwxzdalbxlnky.streamlit.app/
 - 💰 Applicant income and loan details analysis   
 - 📈 Debt-to-income ratio evaluation 
 - 🏦 Credit history-based risk assessment
-- ⚡ Real-time prediction through Streamlit
+- ⚡ Real-time prediction through Streamlit 
 - 🎯 Estimated risk probability
 - 🧹 Automated data preprocessing
 - 🔤 Handling of numerical and categorical features
